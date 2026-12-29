@@ -1,0 +1,170 @@
+[
+  {
+    "id": "cafe", "title": "早班咖啡店", "titleEn": "Opening the cafe", "level": 1, "voice": "am_michael", "icon": "coffee",
+    "scene": "You are learning to open a campus cafe. Listen to the shift leader and repeat what he says.",
+    "sceneZh": "你在学校咖啡店上第一个早班，领班教你开店。",
+    "items": [
+      { "text": "Turn on the lights first.", "icon": "lightbulb" },
+      { "text": "The clean aprons hang behind the door.", "icon": "coat-hanger" },
+      { "text": "Fill the kettle before you do anything else.", "icon": "drop" },
+      { "text": "Fresh milk goes on the top shelf of the fridge.", "icon": "snowflake" },
+      { "text": "Check the date on every carton and throw out the old ones.", "icon": "calendar-check" },
+      { "text": "If the bread arrives late, call the bakery and ask for the driver.", "icon": "bread" },
+      { "text": "Once everything is ready, flip the sign on the window and unlock the front door.", "icon": "storefront" }
+    ]
+  },
+  {
+    "id": "move-in", "title": "新生搬宿舍", "titleEn": "Move-in day", "level": 1, "voice": "af_heart", "icon": "house",
+    "scene": "You are learning to help new students on move-in day. Listen to the hall manager and repeat what she says.",
+    "sceneZh": "开学第一天，你帮新生搬进宿舍，楼长教你怎么说。",
+    "items": [
+      { "text": "Welcome to your new home.", "icon": "house" },
+      { "text": "Please park on the left side.", "icon": "car" },
+      { "text": "You can borrow a cart from the front desk.", "icon": "shopping-cart" },
+      { "text": "The elevators are busy, so take the stairs with small items.", "icon": "stairs" },
+      { "text": "Your key opens the main door and the laundry room.", "icon": "key" },
+      { "text": "If anything in your room is broken, write it down on this form.", "icon": "clipboard-text" },
+      { "text": "Quiet hours begin at ten, but we ask everyone to keep the noise down after nine.", "icon": "moon-stars" }
+    ]
+  },
+  {
+    "id": "backstage", "title": "小剧场后台", "titleEn": "Backstage", "level": 1, "voice": "am_puck", "icon": "mask-happy",
+    "scene": "You are learning to work backstage at a small theater. Listen to the stage manager and repeat what he says.",
+    "sceneZh": "你在小剧场后台帮忙，舞台监督教你规矩。",
+    "items": [
+      { "text": "No talking near the curtain.", "icon": "speaker-simple-slash" },
+      { "text": "Wear dark clothes and soft shoes.", "icon": "sneaker" },
+      { "text": "Hand the actor his letter when the music stops.", "icon": "envelope" },
+      { "text": "The props on this table are in the right order.", "icon": "list-numbers" },
+      { "text": "The red light means wait, and the blue light means go.", "icon": "traffic-signal" },
+      { "text": "Somebody always forgets the hat, so check the chair before every scene.", "icon": "cowboy-hat" },
+      { "text": "After the final bow, count to five before you let the curtain come down.", "say": "After the final bough, count to five before you let the curtain come down.", "icon": "hands-clapping" }
+    ]
+  },
+  {
+    "id": "hotel", "title": "小旅馆前台", "titleEn": "The front desk", "level": 1, "voice": "af_bella", "icon": "bell-ringing",
+    "scene": "You are learning to work at the front desk of a small hotel. Listen to the owner and repeat what she says.",
+    "sceneZh": "你在小旅馆前台实习，老板教你怎么招呼客人。",
+    "items": [
+      { "text": "Breakfast is served until ten.", "icon": "fork-knife" },
+      { "text": "Your room faces the quiet garden.", "icon": "tree" },
+      { "text": "The heater takes a few minutes to warm up.", "icon": "thermometer-hot" },
+      { "text": "I can hold your luggage until your train leaves.", "icon": "suitcase" },
+      { "text": "The bakery across the street opens earlier than our kitchen.", "icon": "bread" },
+      { "text": "If you need a taxi in the morning, please let us know tonight.", "icon": "taxi" },
+      { "text": "We don't have an elevator, but someone will gladly carry your bags up the stairs.", "icon": "stairs" }
+    ]
+  },
+  {
+    "id": "garden", "title": "社区小菜园", "titleEn": "The community garden", "level": 2, "voice": "bf_emma", "icon": "plant",
+    "scene": "You are learning to look after a community garden. Listen to the head gardener and repeat what she says.",
+    "sceneZh": "你报名照看社区菜园，园丁带你走一圈。",
+    "items": [
+      { "text": "Every bed has a number.", "icon": "hash" },
+      { "text": "Water the roots, not the leaves.", "icon": "drop" },
+      { "text": "These tomatoes need more sun than the lettuce does.", "icon": "sun" },
+      { "text": "Pull the weeds gently so the roots come out whole.", "icon": "hand-grabbing" },
+      { "text": "We keep the tools in the wooden shed next to the gate.", "icon": "shovel" },
+      { "text": "Any vegetables that nobody picks by Friday are taken to the food bank.", "icon": "carrot" },
+      { "text": "If you notice insects on the underside of a leaf, take a photo and show me.", "icon": "bug-beetle" }
+    ]
+  },
+  {
+    "id": "radio", "title": "校园电台", "titleEn": "On the air", "level": 2, "voice": "af_heart", "icon": "radio",
+    "scene": "You are learning to host a show at the campus radio station. Listen to the producer and repeat what she says.",
+    "sceneZh": "你第一次上校园电台主持节目，制作人教你注意什么。",
+    "items": [
+      { "text": "Put your headphones on first.", "icon": "headphones" },
+      { "text": "Smile when you talk, because people can hear it.", "icon": "smiley" },
+      { "text": "This green light means that we are on the air.", "icon": "broadcast" },
+      { "text": "Sit up straight and keep your papers away from the microphone.", "icon": "microphone" },
+      { "text": "Read the weather slowly and repeat the temperature at the end.", "icon": "cloud-sun" },
+      { "text": "If you lose your place, play some music and take a deep breath.", "icon": "music-notes" },
+      { "text": "Always thank the guests by name before you move on to the next part of the show.", "icon": "handshake" }
+    ]
+  },
+  {
+    "id": "river", "title": "河边清理日", "titleEn": "River clean-up", "level": 2, "voice": "am_michael", "icon": "waves",
+    "scene": "You are training to lead a river clean-up. Listen to the organizer and repeat what he says.",
+    "sceneZh": "你要带一队人清理河岸，组织者先教你怎么交代大家。",
+    "items": [
+      { "text": "Everyone needs gloves and boots.", "icon": "boot" },
+      { "text": "Work in pairs and stay together.", "icon": "users" },
+      { "text": "Glass goes in the blue bucket, never in the bag.", "icon": "recycle" },
+      { "text": "Leave the branches alone, because birds build nests in them.", "icon": "bird" },
+      { "text": "The bank is slippery here, so keep both feet on the stones.", "icon": "footprints" },
+      { "text": "Count the bottles as you go, and tell me the total at lunch.", "icon": "list-numbers" },
+      { "text": "If you find something that looks dangerous, leave it where it is and raise your hand.", "icon": "hand-palm" }
+    ]
+  },
+  {
+    "id": "repair", "title": "修东西的下午", "titleEn": "The repair table", "level": 2, "voice": "am_puck", "icon": "wrench",
+    "scene": "You are learning to run a repair table at a community center. Listen to the workshop leader and repeat what he says.",
+    "sceneZh": "社区里有人摆了张修理桌，师傅教你怎么帮人修东西。",
+    "items": [
+      { "text": "Unplug it before you start.", "icon": "plug" },
+      { "text": "Take a picture of every step.", "icon": "camera" },
+      { "text": "Keep the small screws in this metal tray.", "icon": "screwdriver" },
+      { "text": "Most of the broken lamps only need a new switch.", "icon": "lamp" },
+      { "text": "Ask the owner what happened just before it stopped working.", "icon": "chat-circle-dots" },
+      { "text": "Don't force the cover open, because the plastic cracks easily in cold weather.", "icon": "warning" },
+      { "text": "When you finish, write a short note about what you fixed and what still needs attention.", "icon": "note-pencil" }
+    ]
+  },
+  {
+    "id": "lab", "title": "化学实验室", "titleEn": "Lab rules", "level": 2, "voice": "bm_george", "icon": "flask",
+    "scene": "You are learning the rules of a chemistry lab. Listen to the lab assistant and repeat what he says.",
+    "sceneZh": "第一次进化学实验室，助教一条一条讲规矩。",
+    "items": [
+      { "text": "Goggles go on before anything else.", "icon": "goggles" },
+      { "text": "Long hair must be tied back.", "icon": "scissors" },
+      { "text": "Label every bottle with the date and your name.", "icon": "tag" },
+      { "text": "Never pour any liquid back into the original bottle.", "icon": "flask" },
+      { "text": "The fan should be running whenever the gas is switched on.", "icon": "fan" },
+      { "text": "If something spills, tell me first and then help me clean it up.", "icon": "broom" },
+      { "text": "Write down what you actually saw, even if it isn't what you expected to see.", "icon": "notebook" }
+    ]
+  },
+  {
+    "id": "stars", "title": "看星星之夜", "titleEn": "Star night", "level": 3, "voice": "bm_george", "icon": "planet",
+    "scene": "You are training to lead a star-watching night. Listen to the senior guide and repeat what he says.",
+    "sceneZh": "你要带大家看一晚上星星，老向导先教你怎么讲。",
+    "items": [
+      { "text": "Let your eyes adjust slowly.", "icon": "eye" },
+      { "text": "Please switch your phones to night mode.", "icon": "device-mobile" },
+      { "text": "The bright dot above the trees is actually a planet.", "icon": "planet" },
+      { "text": "Each person gets about a minute before we change places.", "icon": "hourglass-medium" },
+      { "text": "The telescope moves easily, so please don't lean on it while you look.", "icon": "binoculars" },
+      { "text": "Clouds are moving in from the west, so let's look at the moon first.", "icon": "cloud-moon" },
+      { "text": "When you share what you saw, describe its shape and color before you look up its name.", "icon": "chat-circle-text" }
+    ]
+  },
+  {
+    "id": "museum", "title": "夜里的博物馆", "titleEn": "The museum at night", "level": 3, "voice": "bf_emma", "icon": "bank",
+    "scene": "You are learning to guide visitors through a history museum. Listen to the head guide and repeat what she says.",
+    "sceneZh": "博物馆晚上也开门，讲解员教你带一趟参观。",
+    "items": [
+      { "text": "Bags stay in the lockers.", "icon": "lockers" },
+      { "text": "The tour begins beside the old clock.", "icon": "clock" },
+      { "text": "Photographs are fine, but please turn off your flash.", "icon": "camera" },
+      { "text": "This boat was found by a farmer who was digging a well.", "icon": "boat" },
+      { "text": "Nobody knows who painted it, although there are several good guesses.", "icon": "paint-brush" },
+      { "text": "The letters in this case were never meant to be read by strangers.", "icon": "envelope-open" },
+      { "text": "Before we go upstairs, look back at the door and notice how low the frame is.", "icon": "door-open" }
+    ]
+  },
+  {
+    "id": "pottery", "title": "陶艺入门课", "titleEn": "First pottery class", "level": 3, "voice": "af_bella", "icon": "hand-palm",
+    "scene": "You are learning to teach pottery to beginners. Listen to the instructor and repeat what she says.",
+    "sceneZh": "你要教新手做陶艺，老师先把要领讲给你听。",
+    "items": [
+      { "text": "Begin with a small piece.", "icon": "hand" },
+      { "text": "Press it until the air comes out.", "icon": "hand-pointing" },
+      { "text": "Wet hands make the clay much easier to shape.", "icon": "drop" },
+      { "text": "Keep your elbows still and let the wheel do the work.", "icon": "arrows-clockwise" },
+      { "text": "If one side gets too thin, it is better to stop and start again.", "icon": "scales" },
+      { "text": "Cups shrink in the oven, so make them a little larger than you want.", "icon": "oven" },
+      { "text": "The color you paint today will look completely different after we heat it twice.", "icon": "palette" }
+    ]
+  }
+]

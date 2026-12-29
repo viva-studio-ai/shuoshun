@@ -1,0 +1,1096 @@
+{
+ "repeat/cafe/scene": {
+  "text": "You are learning to open a campus cafe. Listen to the shift leader and repeat what he says.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 5.37,
+  "v": 3
+ },
+ "repeat/cafe/1": {
+  "text": "Turn on the lights first.",
+  "voice": "am_michael",
+  "speed": 0.84,
+  "sec": 1.72,
+  "v": 3
+ },
+ "repeat/cafe/2": {
+  "text": "The clean aprons hang behind the door.",
+  "voice": "am_michael",
+  "speed": 0.84,
+  "sec": 2.79,
+  "v": 3
+ },
+ "repeat/cafe/3": {
+  "text": "Fill the kettle before you do anything else.",
+  "voice": "am_michael",
+  "speed": 0.84,
+  "sec": 2.91,
+  "v": 3
+ },
+ "repeat/cafe/4": {
+  "text": "Fresh milk goes on the top shelf of the fridge.",
+  "voice": "am_michael",
+  "speed": 0.84,
+  "sec": 3.21,
+  "v": 3
+ },
+ "repeat/cafe/5": {
+  "text": "Check the date on every carton and throw out the old ones.",
+  "voice": "am_michael",
+  "speed": 0.84,
+  "sec": 4.44,
+  "v": 3
+ },
+ "repeat/cafe/6": {
+  "text": "If the bread arrives late, call the bakery and ask for the driver.",
+  "voice": "am_michael",
+  "speed": 0.84,
+  "sec": 4.66,
+  "v": 3
+ },
+ "repeat/cafe/7": {
+  "text": "Once everything is ready, flip the sign on the window and unlock the front door.",
+  "voice": "am_michael",
+  "speed": 0.84,
+  "sec": 5.79,
+  "v": 3
+ },
+ "repeat/move-in/scene": {
+  "text": "You are learning to help new students on move-in day. Listen to the hall manager and repeat what she says.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 6.62,
+  "v": 3
+ },
+ "repeat/move-in/1": {
+  "text": "Welcome to your new home.",
+  "voice": "af_heart",
+  "speed": 0.84,
+  "sec": 1.64,
+  "v": 3
+ },
+ "repeat/move-in/2": {
+  "text": "Please park on the left side.",
+  "voice": "af_heart",
+  "speed": 0.84,
+  "sec": 1.79,
+  "v": 3
+ },
+ "repeat/move-in/3": {
+  "text": "You can borrow a cart from the front desk.",
+  "voice": "af_heart",
+  "speed": 0.84,
+  "sec": 2.41,
+  "v": 3
+ },
+ "repeat/move-in/4": {
+  "text": "The elevators are busy, so take the stairs with small items.",
+  "voice": "af_heart",
+  "speed": 0.84,
+  "sec": 4.09,
+  "v": 3
+ },
+ "repeat/move-in/5": {
+  "text": "Your key opens the main door and the laundry room.",
+  "voice": "af_heart",
+  "speed": 0.84,
+  "sec": 3.19,
+  "v": 3
+ },
+ "repeat/move-in/6": {
+  "text": "If anything in your room is broken, write it down on this form.",
+  "voice": "af_heart",
+  "speed": 0.84,
+  "sec": 3.94,
+  "v": 3
+ },
+ "repeat/move-in/7": {
+  "text": "Quiet hours begin at ten, but we ask everyone to keep the noise down after nine.",
+  "voice": "af_heart",
+  "speed": 0.84,
+  "sec": 5.74,
+  "v": 3
+ },
+ "repeat/backstage/scene": {
+  "text": "You are learning to work backstage at a small theater. Listen to the stage manager and repeat what he says.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 6.14,
+  "v": 3
+ },
+ "repeat/backstage/1": {
+  "text": "No talking near the curtain.",
+  "voice": "am_puck",
+  "speed": 0.84,
+  "sec": 1.59,
+  "v": 3
+ },
+ "repeat/backstage/2": {
+  "text": "Wear dark clothes and soft shoes.",
+  "voice": "am_puck",
+  "speed": 0.84,
+  "sec": 1.99,
+  "v": 3
+ },
+ "repeat/backstage/3": {
+  "text": "Hand the actor his letter when the music stops.",
+  "voice": "am_puck",
+  "speed": 0.84,
+  "sec": 2.66,
+  "v": 3
+ },
+ "repeat/backstage/4": {
+  "text": "The props on this table are in the right order.",
+  "voice": "am_puck",
+  "speed": 0.84,
+  "sec": 2.68,
+  "v": 3
+ },
+ "repeat/backstage/5": {
+  "text": "The red light means wait, and the blue light means go.",
+  "voice": "am_puck",
+  "speed": 0.84,
+  "sec": 3.17,
+  "v": 3
+ },
+ "repeat/backstage/6": {
+  "text": "Somebody always forgets the hat, so check the chair before every scene.",
+  "voice": "am_puck",
+  "speed": 0.84,
+  "sec": 4.41,
+  "v": 3
+ },
+ "repeat/backstage/7": {
+  "text": "After the final bow, count to five before you let the curtain come down.",
+  "say": "After the final bough, count to five before you let the curtain come down.",
+  "voice": "am_puck",
+  "speed": 0.84,
+  "sec": 4.52,
+  "v": 3
+ },
+ "repeat/hotel/scene": {
+  "text": "You are learning to work at the front desk of a small hotel. Listen to the owner and repeat what she says.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 6.7,
+  "v": 3
+ },
+ "repeat/hotel/1": {
+  "text": "Breakfast is served until ten.",
+  "voice": "af_bella",
+  "speed": 0.84,
+  "sec": 2.24,
+  "v": 3
+ },
+ "repeat/hotel/2": {
+  "text": "Your room faces the quiet garden.",
+  "voice": "af_bella",
+  "speed": 0.84,
+  "sec": 2.34,
+  "v": 3
+ },
+ "repeat/hotel/3": {
+  "text": "The heater takes a few minutes to warm up.",
+  "voice": "af_bella",
+  "speed": 0.84,
+  "sec": 2.56,
+  "v": 3
+ },
+ "repeat/hotel/4": {
+  "text": "I can hold your luggage until your train leaves.",
+  "voice": "af_bella",
+  "speed": 0.84,
+  "sec": 3.09,
+  "v": 3
+ },
+ "repeat/hotel/5": {
+  "text": "The bakery across the street opens earlier than our kitchen.",
+  "voice": "af_bella",
+  "speed": 0.84,
+  "sec": 3.99,
+  "v": 3
+ },
+ "repeat/hotel/6": {
+  "text": "If you need a taxi in the morning, please let us know tonight.",
+  "voice": "af_bella",
+  "speed": 0.84,
+  "sec": 3.81,
+  "v": 3
+ },
+ "repeat/hotel/7": {
+  "text": "We don't have an elevator, but someone will gladly carry your bags up the stairs.",
+  "voice": "af_bella",
+  "speed": 0.84,
+  "sec": 5.04,
+  "v": 3
+ },
+ "repeat/garden/scene": {
+  "text": "You are learning to look after a community garden. Listen to the head gardener and repeat what she says.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 6.37,
+  "v": 3
+ },
+ "repeat/garden/1": {
+  "text": "Every bed has a number.",
+  "voice": "bf_emma",
+  "speed": 0.89,
+  "sec": 1.39,
+  "v": 3
+ },
+ "repeat/garden/2": {
+  "text": "Water the roots, not the leaves.",
+  "voice": "bf_emma",
+  "speed": 0.89,
+  "sec": 1.89,
+  "v": 3
+ },
+ "repeat/garden/3": {
+  "text": "These tomatoes need more sun than the lettuce does.",
+  "voice": "bf_emma",
+  "speed": 0.89,
+  "sec": 2.79,
+  "v": 3
+ },
+ "repeat/garden/4": {
+  "text": "Pull the weeds gently so the roots come out whole.",
+  "voice": "bf_emma",
+  "speed": 0.89,
+  "sec": 2.69,
+  "v": 3
+ },
+ "repeat/garden/5": {
+  "text": "We keep the tools in the wooden shed next to the gate.",
+  "voice": "bf_emma",
+  "speed": 0.89,
+  "sec": 2.69,
+  "v": 3
+ },
+ "repeat/garden/6": {
+  "text": "Any vegetables that nobody picks by Friday are taken to the food bank.",
+  "voice": "bf_emma",
+  "speed": 0.89,
+  "sec": 4.09,
+  "v": 3
+ },
+ "repeat/garden/7": {
+  "text": "If you notice insects on the underside of a leaf, take a photo and show me.",
+  "voice": "bf_emma",
+  "speed": 0.89,
+  "sec": 4.16,
+  "v": 3
+ },
+ "repeat/radio/scene": {
+  "text": "You are learning to host a show at the campus radio station. Listen to the producer and repeat what she says.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 7,
+  "v": 3
+ },
+ "repeat/radio/1": {
+  "text": "Put your headphones on first.",
+  "voice": "af_heart",
+  "speed": 0.89,
+  "sec": 1.74,
+  "v": 3
+ },
+ "repeat/radio/2": {
+  "text": "Smile when you talk, because people can hear it.",
+  "voice": "af_heart",
+  "speed": 0.89,
+  "sec": 2.69,
+  "v": 3
+ },
+ "repeat/radio/3": {
+  "text": "This green light means that we are on the air.",
+  "voice": "af_heart",
+  "speed": 0.89,
+  "sec": 2.54,
+  "v": 3
+ },
+ "repeat/radio/4": {
+  "text": "Sit up straight and keep your papers away from the microphone.",
+  "voice": "af_heart",
+  "speed": 0.89,
+  "sec": 3.49,
+  "v": 3
+ },
+ "repeat/radio/5": {
+  "text": "Read the weather slowly and repeat the temperature at the end.",
+  "voice": "af_heart",
+  "speed": 0.89,
+  "sec": 3.59,
+  "v": 3
+ },
+ "repeat/radio/6": {
+  "text": "If you lose your place, play some music and take a deep breath.",
+  "voice": "af_heart",
+  "speed": 0.89,
+  "sec": 3.46,
+  "v": 3
+ },
+ "repeat/radio/7": {
+  "text": "Always thank the guests by name before you move on to the next part of the show.",
+  "voice": "af_heart",
+  "speed": 0.89,
+  "sec": 4.49,
+  "v": 3
+ },
+ "repeat/river/scene": {
+  "text": "You are training to lead a river clean-up. Listen to the organizer and repeat what he says.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 5.09,
+  "v": 3
+ },
+ "repeat/river/1": {
+  "text": "Everyone needs gloves and boots.",
+  "voice": "am_michael",
+  "speed": 0.89,
+  "sec": 2.21,
+  "v": 3
+ },
+ "repeat/river/2": {
+  "text": "Work in pairs and stay together.",
+  "voice": "am_michael",
+  "speed": 0.89,
+  "sec": 2.19,
+  "v": 3
+ },
+ "repeat/river/3": {
+  "text": "Glass goes in the blue bucket, never in the bag.",
+  "voice": "am_michael",
+  "speed": 0.89,
+  "sec": 3.36,
+  "v": 3
+ },
+ "repeat/river/4": {
+  "text": "Leave the branches alone, because birds build nests in them.",
+  "voice": "am_michael",
+  "speed": 0.89,
+  "sec": 3.97,
+  "v": 3
+ },
+ "repeat/river/5": {
+  "text": "The bank is slippery here, so keep both feet on the stones.",
+  "voice": "am_michael",
+  "speed": 0.89,
+  "sec": 3.96,
+  "v": 3
+ },
+ "repeat/river/6": {
+  "text": "Count the bottles as you go, and tell me the total at lunch.",
+  "voice": "am_michael",
+  "speed": 0.89,
+  "sec": 4.06,
+  "v": 3
+ },
+ "repeat/river/7": {
+  "text": "If you find something that looks dangerous, leave it where it is and raise your hand.",
+  "voice": "am_michael",
+  "speed": 0.89,
+  "sec": 5.59,
+  "v": 3
+ },
+ "repeat/repair/scene": {
+  "text": "You are learning to run a repair table at a community center. Listen to the workshop leader and repeat what he says.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 6.52,
+  "v": 3
+ },
+ "repeat/repair/1": {
+  "text": "Unplug it before you start.",
+  "voice": "am_puck",
+  "speed": 0.89,
+  "sec": 1.53,
+  "v": 3
+ },
+ "repeat/repair/2": {
+  "text": "Take a picture of every step.",
+  "voice": "am_puck",
+  "speed": 0.89,
+  "sec": 1.76,
+  "v": 3
+ },
+ "repeat/repair/3": {
+  "text": "Keep the small screws in this metal tray.",
+  "voice": "am_puck",
+  "speed": 0.89,
+  "sec": 2.33,
+  "v": 3
+ },
+ "repeat/repair/4": {
+  "text": "Most of the broken lamps only need a new switch.",
+  "voice": "am_puck",
+  "speed": 0.89,
+  "sec": 2.95,
+  "v": 3
+ },
+ "repeat/repair/5": {
+  "text": "Ask the owner what happened just before it stopped working.",
+  "voice": "am_puck",
+  "speed": 0.89,
+  "sec": 3.12,
+  "v": 3
+ },
+ "repeat/repair/6": {
+  "text": "Don't force the cover open, because the plastic cracks easily in cold weather.",
+  "voice": "am_puck",
+  "speed": 0.89,
+  "sec": 4.78,
+  "v": 3
+ },
+ "repeat/repair/7": {
+  "text": "When you finish, write a short note about what you fixed and what still needs attention.",
+  "voice": "am_puck",
+  "speed": 0.89,
+  "sec": 4.66,
+  "v": 3
+ },
+ "repeat/lab/scene": {
+  "text": "You are learning the rules of a chemistry lab. Listen to the lab assistant and repeat what he says.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 5.54,
+  "v": 3
+ },
+ "repeat/lab/1": {
+  "text": "Goggles go on before anything else.",
+  "voice": "bm_george",
+  "speed": 0.89,
+  "sec": 2.44,
+  "v": 3
+ },
+ "repeat/lab/2": {
+  "text": "Long hair must be tied back.",
+  "voice": "bm_george",
+  "speed": 0.89,
+  "sec": 2.09,
+  "v": 3
+ },
+ "repeat/lab/3": {
+  "text": "Label every bottle with the date and your name.",
+  "voice": "bm_george",
+  "speed": 0.89,
+  "sec": 3.06,
+  "v": 3
+ },
+ "repeat/lab/4": {
+  "text": "Never pour any liquid back into the original bottle.",
+  "voice": "bm_george",
+  "speed": 0.89,
+  "sec": 3.19,
+  "v": 3
+ },
+ "repeat/lab/5": {
+  "text": "The fan should be running whenever the gas is switched on.",
+  "voice": "bm_george",
+  "speed": 0.89,
+  "sec": 3.74,
+  "v": 3
+ },
+ "repeat/lab/6": {
+  "text": "If something spills, tell me first and then help me clean it up.",
+  "voice": "bm_george",
+  "speed": 0.89,
+  "sec": 4.19,
+  "v": 3
+ },
+ "repeat/lab/7": {
+  "text": "Write down what you actually saw, even if it isn't what you expected to see.",
+  "voice": "bm_george",
+  "speed": 0.89,
+  "sec": 4.81,
+  "v": 3
+ },
+ "repeat/stars/scene": {
+  "text": "You are training to lead a star-watching night. Listen to the senior guide and repeat what he says.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 5.52,
+  "v": 3
+ },
+ "repeat/stars/1": {
+  "text": "Let your eyes adjust slowly.",
+  "voice": "bm_george",
+  "speed": 0.94,
+  "sec": 2.34,
+  "v": 3
+ },
+ "repeat/stars/2": {
+  "text": "Please switch your phones to night mode.",
+  "voice": "bm_george",
+  "speed": 0.94,
+  "sec": 2.49,
+  "v": 3
+ },
+ "repeat/stars/3": {
+  "text": "The bright dot above the trees is actually a planet.",
+  "voice": "bm_george",
+  "speed": 0.94,
+  "sec": 3.34,
+  "v": 3
+ },
+ "repeat/stars/4": {
+  "text": "Each person gets about a minute before we change places.",
+  "voice": "bm_george",
+  "speed": 0.94,
+  "sec": 3.34,
+  "v": 3
+ },
+ "repeat/stars/5": {
+  "text": "The telescope moves easily, so please don't lean on it while you look.",
+  "voice": "bm_george",
+  "speed": 0.94,
+  "sec": 4.14,
+  "v": 3
+ },
+ "repeat/stars/6": {
+  "text": "Clouds are moving in from the west, so let's look at the moon first.",
+  "voice": "bm_george",
+  "speed": 0.94,
+  "sec": 4.09,
+  "v": 3
+ },
+ "repeat/stars/7": {
+  "text": "When you share what you saw, describe its shape and color before you look up its name.",
+  "voice": "bm_george",
+  "speed": 0.94,
+  "sec": 5.01,
+  "v": 3
+ },
+ "repeat/museum/scene": {
+  "text": "You are learning to guide visitors through a history museum. Listen to the head guide and repeat what she says.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 6.92,
+  "v": 3
+ },
+ "repeat/museum/1": {
+  "text": "Bags stay in the lockers.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "sec": 1.49,
+  "v": 3
+ },
+ "repeat/museum/2": {
+  "text": "The tour begins beside the old clock.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "sec": 2.06,
+  "v": 3
+ },
+ "repeat/museum/3": {
+  "text": "Photographs are fine, but please turn off your flash.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "sec": 2.76,
+  "v": 3
+ },
+ "repeat/museum/4": {
+  "text": "This boat was found by a farmer who was digging a well.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "sec": 2.84,
+  "v": 3
+ },
+ "repeat/museum/5": {
+  "text": "Nobody knows who painted it, although there are several good guesses.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "sec": 3.41,
+  "v": 3
+ },
+ "repeat/museum/6": {
+  "text": "The letters in this case were never meant to be read by strangers.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "sec": 3.29,
+  "v": 3
+ },
+ "repeat/museum/7": {
+  "text": "Before we go upstairs, look back at the door and notice how low the frame is.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "sec": 3.91,
+  "v": 3
+ },
+ "repeat/pottery/scene": {
+  "text": "You are learning to teach pottery to beginners. Listen to the instructor and repeat what she says.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 6.22,
+  "v": 3
+ },
+ "repeat/pottery/1": {
+  "text": "Begin with a small piece.",
+  "voice": "af_bella",
+  "speed": 0.94,
+  "sec": 1.46,
+  "v": 3
+ },
+ "repeat/pottery/2": {
+  "text": "Press it until the air comes out.",
+  "voice": "af_bella",
+  "speed": 0.94,
+  "sec": 2.04,
+  "v": 3
+ },
+ "repeat/pottery/3": {
+  "text": "Wet hands make the clay much easier to shape.",
+  "voice": "af_bella",
+  "speed": 0.94,
+  "sec": 2.53,
+  "v": 3
+ },
+ "repeat/pottery/4": {
+  "text": "Keep your elbows still and let the wheel do the work.",
+  "voice": "af_bella",
+  "speed": 0.94,
+  "sec": 3.06,
+  "v": 3
+ },
+ "repeat/pottery/5": {
+  "text": "If one side gets too thin, it is better to stop and start again.",
+  "voice": "af_bella",
+  "speed": 0.94,
+  "sec": 4.11,
+  "v": 3
+ },
+ "repeat/pottery/6": {
+  "text": "Cups shrink in the oven, so make them a little larger than you want.",
+  "voice": "af_bella",
+  "speed": 0.94,
+  "sec": 4.04,
+  "v": 3
+ },
+ "repeat/pottery/7": {
+  "text": "The color you paint today will look completely different after we heat it twice.",
+  "voice": "af_bella",
+  "speed": 0.94,
+  "sec": 4.59,
+  "v": 3
+ },
+ "interview/sleep/scene": {
+  "text": "You have agreed to take part in a short study about sleep. A researcher will ask you four questions.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 6.43,
+  "v": 3
+ },
+ "interview/sleep/1": {
+  "text": "Thanks for making time today. Let's start with something simple. What time did you go to bed last night, and what were you doing in the hour before that?",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sec": 8.5,
+  "v": 3
+ },
+ "interview/sleep/2": {
+  "text": "I see. Now think of a night when you slept really badly. What kept you awake, and how did you feel the next day?",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sec": 6.55,
+  "v": 3
+ },
+ "interview/sleep/3": {
+  "text": "That sounds familiar to a lot of people. Some say they work best early in the morning, and others say their best ideas come late at night. Which sounds more like you, and why do you think that is?",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sec": 11.43,
+  "v": 3
+ },
+ "interview/sleep/4": {
+  "text": "Here is my last question. Some schools now start the first class an hour later so that students can get more sleep. Do you think more schools should do this? Why or why not?",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sec": 10.54,
+  "v": 3
+ },
+ "interview/repair/scene": {
+  "text": "A reporter from the student newspaper is writing about why people repair things or throw them away. You have agreed to a short interview.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 7.5,
+  "v": 3
+ },
+ "interview/repair/1": {
+  "text": "Thanks for talking to me. First, tell me about something you own that has lasted a long time. What is it, and how did you get it?",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "sec": 8.97,
+  "v": 3
+ },
+ "interview/repair/2": {
+  "text": "Nice. And what about something that broke? What happened to it, and what did you do next?",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "sec": 5.9,
+  "v": 3
+ },
+ "interview/repair/3": {
+  "text": "Interesting. Repairing things used to be normal, but these days many people simply buy a new one. Why do you think that has changed?",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "sec": 9.15,
+  "v": 3
+ },
+ "interview/repair/4": {
+  "text": "One last question. Some people think companies should have to make products that are easy to repair, even if that makes them more expensive. Do you agree? Why or why not?",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "sec": 12.02,
+  "v": 3
+ },
+ "interview/kitchen/scene": {
+  "text": "You are applying to volunteer at a community kitchen. The coordinator has a few questions for you.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 6.61,
+  "v": 3
+ },
+ "interview/kitchen/1": {
+  "text": "Hello, it's good to meet you. Let's talk about food. What did you have for dinner yesterday, and who did you eat with?",
+  "voice": "bf_emma",
+  "speed": 0.9,
+  "sec": 6.25,
+  "v": 3
+ },
+ "interview/kitchen/2": {
+  "text": "Sounds good. Can you describe a meal that you still remember clearly? What made it special?",
+  "voice": "bf_emma",
+  "speed": 0.9,
+  "sec": 5,
+  "v": 3
+ },
+ "interview/kitchen/3": {
+  "text": "Lovely. Some people really enjoy cooking, while others see it as a waste of time. How do you feel about it, and why?",
+  "voice": "bf_emma",
+  "speed": 0.9,
+  "sec": 6.71,
+  "v": 3
+ },
+ "interview/kitchen/4": {
+  "text": "All right, last one. Restaurants throw away a lot of food every night. Some people say they should be required to give it away for free. What do you think of that idea?",
+  "voice": "bf_emma",
+  "speed": 0.9,
+  "sec": 9.38,
+  "v": 3
+ },
+ "interview/sound/scene": {
+  "text": "You have agreed to help with a study about sound and concentration. A researcher will ask about your experience.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 6.42,
+  "v": 3
+ },
+ "interview/sound/1": {
+  "text": "Thank you for coming in. To begin, where do you usually study, and what can you hear when you are there?",
+  "voice": "bm_george",
+  "speed": 0.9,
+  "sec": 6.25,
+  "v": 3
+ },
+ "interview/sound/2": {
+  "text": "Right. Tell me about a time when noise made something difficult for you. Where were you, and what did you do about it?",
+  "voice": "bm_george",
+  "speed": 0.9,
+  "sec": 7.18,
+  "v": 3
+ },
+ "interview/sound/3": {
+  "text": "I understand. Plenty of students listen to music while they work. Does music help you concentrate, or does it get in the way? Why?",
+  "voice": "bm_george",
+  "speed": 0.9,
+  "sec": 8.76,
+  "v": 3
+ },
+ "interview/sound/4": {
+  "text": "Finally, some libraries now have rooms where people are allowed to talk. Others say that a library should always be silent. Which do you prefer, and why?",
+  "voice": "bm_george",
+  "speed": 0.9,
+  "sec": 9.91,
+  "v": 3
+ },
+ "interview/campus-guide/scene": {
+  "text": "You are applying for a part-time job as a campus tour guide. The manager is interviewing you.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 5.5,
+  "v": 3
+ },
+ "interview/campus-guide/1": {
+  "text": "Welcome, and thanks for applying. Could you tell me a little about yourself, and why this job interests you?",
+  "voice": "am_puck",
+  "speed": 0.9,
+  "sec": 5.95,
+  "v": 3
+ },
+ "interview/campus-guide/2": {
+  "text": "Great. Describe a time when you had to explain something to a person who knew nothing about it. How did you do it?",
+  "voice": "am_puck",
+  "speed": 0.9,
+  "sec": 7.2,
+  "v": 3
+ },
+ "interview/campus-guide/3": {
+  "text": "Good example. Visitors sometimes ask questions that a guide can't answer. What would you do in that situation, and why?",
+  "voice": "am_puck",
+  "speed": 0.9,
+  "sec": 7.05,
+  "v": 3
+ },
+ "interview/campus-guide/4": {
+  "text": "Last question. Some people think students should focus on their classes and not work at all. Others say a job teaches things that classes can't. What is your view?",
+  "voice": "am_puck",
+  "speed": 0.9,
+  "sec": 10.12,
+  "v": 3
+ },
+ "interview/learning/scene": {
+  "text": "You have agreed to take part in a study about how people learn new skills. A researcher will ask you some questions.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 7.04,
+  "v": 3
+ },
+ "interview/learning/1": {
+  "text": "Thanks for joining me. What is something you have learned to do in the past year, and how did you learn it?",
+  "voice": "af_bella",
+  "speed": 0.9,
+  "sec": 5.67,
+  "v": 3
+ },
+ "interview/learning/2": {
+  "text": "Nice. What was the hardest part, and what helped you get past it?",
+  "voice": "af_bella",
+  "speed": 0.9,
+  "sec": 3.9,
+  "v": 3
+ },
+ "interview/learning/3": {
+  "text": "That makes sense. Some people like to learn by watching videos alone, and others need a teacher in the room. Which works better for you, and why is that?",
+  "voice": "af_bella",
+  "speed": 0.9,
+  "sec": 9.43,
+  "v": 3
+ },
+ "interview/learning/4": {
+  "text": "And finally, some people believe that because of the internet, schools will matter much less in the future. Do you agree or disagree? Explain your thinking.",
+  "voice": "af_bella",
+  "speed": 0.9,
+  "sec": 9.75,
+  "v": 3
+ },
+ "interview/neighbors/scene": {
+  "text": "A local magazine is writing about neighbors. A reporter has asked you for a short interview.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 6.12,
+  "v": 3
+ },
+ "interview/neighbors/1": {
+  "text": "Thanks for speaking with me. Could you describe the place where you live now? What is it like?",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sec": 5.1,
+  "v": 3
+ },
+ "interview/neighbors/2": {
+  "text": "And what about your neighbors? Tell me about one of them. How do you know each other?",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sec": 4.33,
+  "v": 3
+ },
+ "interview/neighbors/3": {
+  "text": "I see. In some places people know everyone on their street, and in others they hardly say hello. Why do you think it is so different?",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sec": 8.05,
+  "v": 3
+ },
+ "interview/neighbors/4": {
+  "text": "One more question. Some people say it's better to keep a polite distance from your neighbors. Others say neighbors should be like family. Where do you stand, and why?",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sec": 9.26,
+  "v": 3
+ },
+ "interview/games/scene": {
+  "text": "You have agreed to take part in a study about games and free time. A researcher will ask you four questions.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 6.22,
+  "v": 3
+ },
+ "interview/games/1": {
+  "text": "Hello, and thank you for helping us. What do you usually do when you have a free afternoon?",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "sec": 5.95,
+  "v": 3
+ },
+ "interview/games/2": {
+  "text": "Think of a game you played a lot when you were younger. It can be any kind of game. How did you play it, and who did you play with?",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "sec": 8.04,
+  "v": 3
+ },
+ "interview/games/3": {
+  "text": "That's interesting. Some people hate losing, and others don't seem to mind at all. What are you like when you lose, and why do you think you're that way?",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "sec": 9.23,
+  "v": 3
+ },
+ "interview/games/4": {
+  "text": "Last question. Some parents say video games are a waste of time, while others say children can learn a lot from them. What is your opinion?",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "sec": 9.63,
+  "v": 3
+ },
+ "interview/museum/scene": {
+  "text": "A museum is asking visitors for their opinions. A member of staff would like to talk to you for a few minutes.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 6.12,
+  "v": 3
+ },
+ "interview/museum/1": {
+  "text": "Thanks for stopping. When was the last time you visited a museum or an exhibition, and what did you see there?",
+  "voice": "bm_george",
+  "speed": 0.9,
+  "sec": 6.79,
+  "v": 3
+ },
+ "interview/museum/2": {
+  "text": "Good. Is there an old object in your family that matters to you or your parents? Tell me about it.",
+  "voice": "bm_george",
+  "speed": 0.9,
+  "sec": 6.53,
+  "v": 3
+ },
+ "interview/museum/3": {
+  "text": "Thank you for sharing that. Some visitors read every sign in a museum, and others just walk around. What do you usually do, and why?",
+  "voice": "bm_george",
+  "speed": 0.9,
+  "sec": 8.98,
+  "v": 3
+ },
+ "interview/museum/4": {
+  "text": "My last question is about money. Some people think museums should always be free. Others think visitors should pay to support them. What do you think?",
+  "voice": "bm_george",
+  "speed": 0.9,
+  "sec": 9.68,
+  "v": 3
+ },
+ "interview/scholarship/scene": {
+  "text": "You are applying for a scholarship. A member of the committee would like to ask you some questions.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 5.89,
+  "v": 3
+ },
+ "interview/scholarship/1": {
+  "text": "Good morning, and congratulations on reaching this stage. To start, what are you studying now, or what would you like to study?",
+  "voice": "bf_emma",
+  "speed": 0.9,
+  "sec": 6.54,
+  "v": 3
+ },
+ "interview/scholarship/2": {
+  "text": "Thank you. Tell me about a plan of yours that didn't work out. What went wrong, and what did you do?",
+  "voice": "bf_emma",
+  "speed": 0.9,
+  "sec": 5.41,
+  "v": 3
+ },
+ "interview/scholarship/3": {
+  "text": "Thanks for being so honest about that. Some people plan every hour of their day, while others prefer to decide as they go. Which is more like you, and how has it worked out?",
+  "voice": "bf_emma",
+  "speed": 0.9,
+  "sec": 9.5,
+  "v": 3
+ },
+ "interview/scholarship/4": {
+  "text": "Finally, imagine that this money could either help one student for four years or help four students for one year. Which would you choose, and why?",
+  "voice": "bf_emma",
+  "speed": 0.9,
+  "sec": 7.89,
+  "v": 3
+ },
+ "interview/weather/scene": {
+  "text": "You have agreed to take part in a study about weather and mood. A researcher will ask you some questions.",
+  "voice": "af_sarah",
+  "speed": 0.9,
+  "sec": 5.75,
+  "v": 3
+ },
+ "interview/weather/1": {
+  "text": "Thank you for being here. What has the weather been like where you live this week, and did it change any of your plans?",
+  "voice": "am_puck",
+  "speed": 0.9,
+  "sec": 6.25,
+  "v": 3
+ },
+ "interview/weather/2": {
+  "text": "I see. Can you remember a day when the weather caused you real trouble? What happened?",
+  "voice": "am_puck",
+  "speed": 0.9,
+  "sec": 5.72,
+  "v": 3
+ },
+ "interview/weather/3": {
+  "text": "Wow. Many people say that rain makes them feel sad, but some find it relaxing. What about you, and why?",
+  "voice": "am_puck",
+  "speed": 0.9,
+  "sec": 6.86,
+  "v": 3
+ },
+ "interview/weather/4": {
+  "text": "One last question. When the weather is extremely hot, some people think schools and offices should simply close. Is that a good idea? Why or why not?",
+  "say": "One last question. When the weather is extremely hot, some people think schools and offices should simply cloze. Is that a good idea? Why or why not?",
+  "voice": "am_puck",
+  "speed": 0.9,
+  "sec": 9.64,
+  "v": 3
+ },
+ "interview/helping/scene": {
+  "text": "You are applying to join a volunteer program. The program leader has a few questions for you.",
+  "voice": "am_fenrir",
+  "speed": 0.9,
+  "sec": 6.17,
+  "v": 3
+ },
+ "interview/helping/1": {
+  "text": "Hi, and thanks for your interest in the program. What made you want to volunteer, and what kind of work would you like to do?",
+  "voice": "af_bella",
+  "speed": 0.9,
+  "sec": 7.04,
+  "v": 3
+ },
+ "interview/helping/2": {
+  "text": "Good to know. Tell me about a time when someone helped you. What did they do, and why do you still remember it?",
+  "voice": "af_bella",
+  "speed": 0.9,
+  "sec": 6.33,
+  "v": 3
+ },
+ "interview/helping/3": {
+  "text": "That's a lovely story. Sometimes people say no when you offer to help them. Why do you think that happens, and what would you do?",
+  "voice": "af_bella",
+  "speed": 0.9,
+  "sec": 7.6,
+  "v": 3
+ },
+ "interview/helping/4": {
+  "text": "Last one. Some high schools require every student to do volunteer work. But some people say it isn't really volunteering if you have to do it. What do you think?",
+  "voice": "af_bella",
+  "speed": 0.9,
+  "sec": 10.13,
+  "v": 3
+ }
+}

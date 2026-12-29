@@ -1,0 +1,134 @@
+[
+  {
+    "id": "sleep", "title": "睡眠小调查", "titleEn": "A study about sleep", "voice": "af_heart", "icon": "moon-stars",
+    "scene": "You have agreed to take part in a short study about sleep. A researcher will ask you four questions.",
+    "sceneZh": "你答应参加一个关于睡眠的小研究，研究员在线问你四个问题。",
+    "questions": [
+      { "text": "Thanks for making time today. Let's start with something simple. What time did you go to bed last night, and what were you doing in the hour before that?", "gist": "昨晚几点睡？睡前一小时在干什么？" },
+      { "text": "I see. Now think of a night when you slept really badly. What kept you awake, and how did you feel the next day?", "gist": "有一晚睡得很差：为什么？第二天感觉怎样？" },
+      { "text": "That sounds familiar to a lot of people. Some say they work best early in the morning, and others say their best ideas come late at night. Which sounds more like you, and why do you think that is?", "gist": "你早上状态好还是晚上状态好？为什么？" },
+      { "text": "Here is my last question. Some schools now start the first class an hour later so that students can get more sleep. Do you think more schools should do this? Why or why not?", "gist": "学校该不该推迟一小时上课？为什么？" }
+    ]
+  },
+  {
+    "id": "repair", "title": "修，还是换新的", "titleEn": "Repair or replace", "voice": "am_michael", "icon": "wrench",
+    "scene": "A reporter from the student newspaper is writing about why people repair things or throw them away. You have agreed to a short interview.",
+    "sceneZh": "校报记者在写一篇「东西坏了怎么办」的稿子，想采访你。",
+    "questions": [
+      { "text": "Thanks for talking to me. First, tell me about something you own that has lasted a long time. What is it, and how did you get it?", "gist": "你有什么用了很久的东西？怎么来的？" },
+      { "text": "Nice. And what about something that broke? What happened to it, and what did you do next?", "gist": "说一件坏掉的东西：怎么坏的？后来怎么办？" },
+      { "text": "Interesting. Repairing things used to be normal, but these days many people simply buy a new one. Why do you think that has changed?", "gist": "以前都修，现在都买新的，为什么？" },
+      { "text": "One last question. Some people think companies should have to make products that are easy to repair, even if that makes them more expensive. Do you agree? Why or why not?", "gist": "该不该要求厂家把东西做得好修，哪怕更贵？" }
+    ]
+  },
+  {
+    "id": "kitchen", "title": "社区厨房", "titleEn": "The community kitchen", "voice": "bf_emma", "icon": "cooking-pot",
+    "scene": "You are applying to volunteer at a community kitchen. The coordinator has a few questions for you.",
+    "sceneZh": "你想去社区厨房做志愿者，负责人跟你聊几句。",
+    "questions": [
+      { "text": "Hello, it's good to meet you. Let's talk about food. What did you have for dinner yesterday, and who did you eat with?", "gist": "昨晚吃了什么？跟谁吃的？" },
+      { "text": "Sounds good. Can you describe a meal that you still remember clearly? What made it special?", "gist": "说一顿你至今记得的饭，特别在哪里？" },
+      { "text": "Lovely. Some people really enjoy cooking, while others see it as a waste of time. How do you feel about it, and why?", "gist": "你喜欢做饭，还是觉得浪费时间？为什么？" },
+      { "text": "All right, last one. Restaurants throw away a lot of food every night. Some people say they should be required to give it away for free. What do you think of that idea?", "gist": "餐馆该不该把剩下的食物免费送人？" }
+    ]
+  },
+  {
+    "id": "sound", "title": "声音和专心", "titleEn": "Sound and concentration", "voice": "bm_george", "icon": "headphones",
+    "scene": "You have agreed to help with a study about sound and concentration. A researcher will ask about your experience.",
+    "sceneZh": "一个研究想知道声音怎么影响专心，研究员来问你。",
+    "questions": [
+      { "text": "Thank you for coming in. To begin, where do you usually study, and what can you hear when you are there?", "gist": "你平时在哪里学习？能听到什么声音？" },
+      { "text": "Right. Tell me about a time when noise made something difficult for you. Where were you, and what did you do about it?", "gist": "说一次被噪音影响的经历：在哪？你怎么办的？" },
+      { "text": "I understand. Plenty of students listen to music while they work. Does music help you concentrate, or does it get in the way? Why?", "gist": "听音乐让你更专心还是更分心？为什么？" },
+      { "text": "Finally, some libraries now have rooms where people are allowed to talk. Others say that a library should always be silent. Which do you prefer, and why?", "gist": "图书馆该一直安静，还是可以有能说话的地方？" }
+    ]
+  },
+  {
+    "id": "campus-guide", "title": "应聘校园导览", "titleEn": "The campus guide job", "voice": "am_puck", "icon": "signpost",
+    "scene": "You are applying for a part-time job as a campus tour guide. The manager is interviewing you.",
+    "sceneZh": "你应聘校园导览员这份兼职，经理来面试你。",
+    "questions": [
+      { "text": "Welcome, and thanks for applying. Could you tell me a little about yourself, and why this job interests you?", "gist": "简单介绍自己，为什么想做这份工作？" },
+      { "text": "Great. Describe a time when you had to explain something to a person who knew nothing about it. How did you do it?", "gist": "说一次你给外行讲明白一件事的经历。" },
+      { "text": "Good example. Visitors sometimes ask questions that a guide can't answer. What would you do in that situation, and why?", "gist": "游客问的你答不上来，你会怎么办？为什么？" },
+      { "text": "Last question. Some people think students should focus on their classes and not work at all. Others say a job teaches things that classes can't. What is your view?", "gist": "学生该不该打工？你怎么看？" }
+    ]
+  },
+  {
+    "id": "learning", "title": "跟着视频学", "titleEn": "Learning something new", "voice": "af_bella", "icon": "play-circle",
+    "scene": "You have agreed to take part in a study about how people learn new skills. A researcher will ask you some questions.",
+    "sceneZh": "一个研究在问大家怎么学新东西，研究员来采访你。",
+    "questions": [
+      { "text": "Thanks for joining me. What is something you have learned to do in the past year, and how did you learn it?", "gist": "过去一年你学会了什么？怎么学的？" },
+      { "text": "Nice. What was the hardest part, and what helped you get past it?", "gist": "最难的是哪一步？怎么过去的？" },
+      { "text": "That makes sense. Some people like to learn by watching videos alone, and others need a teacher in the room. Which works better for you, and why is that?", "gist": "自己看视频学，还是要有老师在？为什么？" },
+      { "text": "And finally, some people believe that because of the internet, schools will matter much less in the future. Do you agree or disagree? Explain your thinking.", "gist": "有了网络，学校以后会不那么重要吗？" }
+    ]
+  },
+  {
+    "id": "neighbors", "title": "左邻右舍", "titleEn": "The people next door", "voice": "af_heart", "icon": "house-line",
+    "scene": "A local magazine is writing about neighbors. A reporter has asked you for a short interview.",
+    "sceneZh": "本地杂志在写邻居的故事，记者想听听你的。",
+    "questions": [
+      { "text": "Thanks for speaking with me. Could you describe the place where you live now? What is it like?", "gist": "你现在住的地方什么样？" },
+      { "text": "And what about your neighbors? Tell me about one of them. How do you know each other?", "gist": "说一位邻居，你们怎么认识的？" },
+      { "text": "I see. In some places people know everyone on their street, and in others they hardly say hello. Why do you think it is so different?", "gist": "有的地方邻居很熟，有的不打招呼，为什么？" },
+      { "text": "One more question. Some people say it's better to keep a polite distance from your neighbors. Others say neighbors should be like family. Where do you stand, and why?", "gist": "邻居该保持距离，还是像家人一样？" }
+    ]
+  },
+  {
+    "id": "games", "title": "空闲和游戏", "titleEn": "Games and free time", "voice": "am_michael", "icon": "game-controller",
+    "scene": "You have agreed to take part in a study about games and free time. A researcher will ask you four questions.",
+    "sceneZh": "一个研究在问大家空闲时玩什么，研究员问你四个问题。",
+    "questions": [
+      { "text": "Hello, and thank you for helping us. What do you usually do when you have a free afternoon?", "gist": "空下来的一个下午，你一般做什么？" },
+      { "text": "Think of a game you played a lot when you were younger. It can be any kind of game. How did you play it, and who did you play with?", "gist": "小时候常玩什么游戏？怎么玩？跟谁玩？" },
+      { "text": "That's interesting. Some people hate losing, and others don't seem to mind at all. What are you like when you lose, and why do you think you're that way?", "gist": "你输了会怎样？为什么会这样？" },
+      { "text": "Last question. Some parents say video games are a waste of time, while others say children can learn a lot from them. What is your opinion?", "gist": "电子游戏是浪费时间，还是能学到东西？" }
+    ]
+  },
+  {
+    "id": "museum", "title": "博物馆门口", "titleEn": "Outside the museum", "voice": "bm_george", "icon": "bank",
+    "scene": "A museum is asking visitors for their opinions. A member of staff would like to talk to you for a few minutes.",
+    "sceneZh": "博物馆在门口征求意见，工作人员请你聊几分钟。",
+    "questions": [
+      { "text": "Thanks for stopping. When was the last time you visited a museum or an exhibition, and what did you see there?", "gist": "上次去博物馆或展览是什么时候？看到什么？" },
+      { "text": "Good. Is there an old object in your family that matters to you or your parents? Tell me about it.", "gist": "家里有没有一件重要的旧东西？说说它。" },
+      { "text": "Thank you for sharing that. Some visitors read every sign in a museum, and others just walk around. What do you usually do, and why?", "gist": "你会每块说明都看，还是随便走走？为什么？" },
+      { "text": "My last question is about money. Some people think museums should always be free. Others think visitors should pay to support them. What do you think?", "gist": "博物馆该一直免费，还是该收门票？" }
+    ]
+  },
+  {
+    "id": "scholarship", "title": "奖学金面谈", "titleEn": "The scholarship interview", "voice": "bf_emma", "icon": "graduation-cap",
+    "scene": "You are applying for a scholarship. A member of the committee would like to ask you some questions.",
+    "sceneZh": "你申请了一笔奖学金，评委想跟你聊聊。",
+    "questions": [
+      { "text": "Good morning, and congratulations on reaching this stage. To start, what are you studying now, or what would you like to study?", "gist": "你现在学什么，或者想学什么？" },
+      { "text": "Thank you. Tell me about a plan of yours that didn't work out. What went wrong, and what did you do?", "gist": "说一个没成的计划：哪里出了问题？你怎么办？" },
+      { "text": "Thanks for being so honest about that. Some people plan every hour of their day, while others prefer to decide as they go. Which is more like you, and how has it worked out?", "gist": "你是什么都计划好，还是走一步看一步？" },
+      { "text": "Finally, imagine that this money could either help one student for four years or help four students for one year. Which would you choose, and why?", "gist": "钱够帮一个人四年，或帮四个人一年，你选哪个？" }
+    ]
+  },
+  {
+    "id": "weather", "title": "天气和心情", "titleEn": "Weather and mood", "voice": "am_puck", "icon": "cloud-rain",
+    "scene": "You have agreed to take part in a study about weather and mood. A researcher will ask you some questions.",
+    "sceneZh": "一个研究想知道天气怎么影响心情，研究员来问你。",
+    "questions": [
+      { "text": "Thank you for being here. What has the weather been like where you live this week, and did it change any of your plans?", "gist": "这周天气怎样？影响你的安排了吗？" },
+      { "text": "I see. Can you remember a day when the weather caused you real trouble? What happened?", "gist": "说一次天气给你添麻烦的经历。" },
+      { "text": "Wow. Many people say that rain makes them feel sad, but some find it relaxing. What about you, and why?", "gist": "下雨让你难过还是放松？为什么？" },
+      { "text": "One last question. When the weather is extremely hot, some people think schools and offices should simply close. Is that a good idea? Why or why not?", "say": "One last question. When the weather is extremely hot, some people think schools and offices should simply cloze. Is that a good idea? Why or why not?", "gist": "天太热，学校和公司该不该放假？" }
+    ]
+  },
+  {
+    "id": "helping", "title": "报名做志愿者", "titleEn": "Joining a volunteer program", "voice": "af_bella", "icon": "hand-heart",
+    "scene": "You are applying to join a volunteer program. The program leader has a few questions for you.",
+    "sceneZh": "你报名参加志愿者项目，负责人问你几个问题。",
+    "questions": [
+      { "text": "Hi, and thanks for your interest in the program. What made you want to volunteer, and what kind of work would you like to do?", "gist": "为什么想做志愿者？想做哪种工作？" },
+      { "text": "Good to know. Tell me about a time when someone helped you. What did they do, and why do you still remember it?", "gist": "说一次别人帮你的经历，为什么还记得？" },
+      { "text": "That's a lovely story. Sometimes people say no when you offer to help them. Why do you think that happens, and what would you do?", "gist": "有时你想帮，别人却拒绝，为什么？你会怎么办？" },
+      { "text": "Last one. Some high schools require every student to do volunteer work. But some people say it isn't really volunteering if you have to do it. What do you think?", "gist": "学校规定必须做志愿，还算志愿吗？" }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+public/models/
+public/ort/
+.DS_Store
+*.log
+tools/voice/node_modules/
+tools/voice/cache/
+certs/
+tools/evaluate-data/

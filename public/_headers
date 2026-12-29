@@ -1,0 +1,4 @@
+# Cloudflare Pages、Netlify 用这个文件设响应头：有了跨源隔离，听写能用多线程
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp

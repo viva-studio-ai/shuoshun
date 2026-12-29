@@ -1,0 +1,8 @@
+{
+  "name": "shuoshun-voice",
+  "private": true,
+  "type": "module",
+  "description": "用 Kokoro-82M（Apache-2.0）给题目生成配音。只在改题目时才需要。",
+  "scripts": { "gen": "node gen.mjs" },
+  "dependencies": { "kokoro-js": "1.2.1" }
+}

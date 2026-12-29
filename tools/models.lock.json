@@ -1,0 +1,17 @@
+{
+ "onnx-community/whisper-base.en_timestamped/config.json": "c8a0de5ed8a083565a4319db29d0c210fda35b4d6076c2d711cae53ae00f3cb1",
+ "onnx-community/whisper-base.en_timestamped/generation_config.json": "3479b1f44a07e41db799e22599222fee5816738036def94a39841cb9cdbb4120",
+ "onnx-community/whisper-base.en_timestamped/preprocessor_config.json": "a6a76d28c93edb273669eb9e0b0636a2bddbb1272c3261e47b7ca6dfdbac1b8d",
+ "onnx-community/whisper-base.en_timestamped/tokenizer.json": "5eb60cec1e77aeeb6869a2bb5a8e01a84c3fe5d072d75369343021fe6f5310d0",
+ "onnx-community/whisper-base.en_timestamped/tokenizer_config.json": "93879c3dccdd4b976f709acd85b44778873f30c275e67026f30ca1e4c975230c",
+ "onnx-community/whisper-base.en_timestamped/onnx/encoder_model_quantized.onnx": "9b4d25507aef3d3a8d718695b8adcb0488e66aad8e884333c3fa73a1c3baa906",
+ "onnx-community/whisper-base.en_timestamped/onnx/decoder_model_merged_quantized.onnx": "afa8065a5f023f6e524417f9459cc09969023dd38149cd4dce16628b2c3a1773",
+ "onnx-community/whisper-tiny.en_timestamped/config.json": "251ea843b5901a99efa58c0b99b8052c6019aa3e7d2baf46693a1128ff606233",
+ "onnx-community/whisper-tiny.en_timestamped/generation_config.json": "7b2e8451ed5f118e75fdd991409d72119d21d2fef1eba9723f68fb9c57fe5dc9",
+ "onnx-community/whisper-tiny.en_timestamped/preprocessor_config.json": "a6a76d28c93edb273669eb9e0b0636a2bddbb1272c3261e47b7ca6dfdbac1b8d",
+ "onnx-community/whisper-tiny.en_timestamped/tokenizer.json": "5eb60cec1e77aeeb6869a2bb5a8e01a84c3fe5d072d75369343021fe6f5310d0",
+ "onnx-community/whisper-tiny.en_timestamped/tokenizer_config.json": "93879c3dccdd4b976f709acd85b44778873f30c275e67026f30ca1e4c975230c",
+ "onnx-community/whisper-tiny.en_timestamped/onnx/encoder_model_quantized.onnx": "697eaa5668bb13343965f423d6002273479b8508f592bd26970735516ed5039e",
+ "onnx-community/whisper-tiny.en_timestamped/onnx/decoder_model_merged_quantized.onnx": "f2df67fbe1cf39c9b050d05029b55e217a9467f3453ae5110e2bcc0f5ba73652",
+ "onnx-community/silero-vad/onnx/model.onnx": "a4a068cd6cf1ea8355b84327595838ca748ec29a25bc91fc82e6c299ccdc5808"
+}

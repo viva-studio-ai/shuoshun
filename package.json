@@ -1,0 +1,36 @@
+{
+  "name": "shuoshun",
+  "version": "0.1.0",
+  "private": true,
+  "description": "听一句，说一句，说完就看到哪里漏了、哪里卡了。照 2026 年 TOEFL iBT® 口语考试的两种题练复述和面试，录音不离开你的设备。和 ETS 没有关系。",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "start": "node tools/serve.mjs",
+    "test": "vitest run",
+    "check": "tsc --noEmit",
+    "pages": "npm run build && node tools/pages.mjs",
+    "models": "node tools/models.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
+    "@huggingface/transformers": "4.3.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@phosphor-icons/core": "^2.1.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
